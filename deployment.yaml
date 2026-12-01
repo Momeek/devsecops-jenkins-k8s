@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: asgbuggy
-        image: 429128461530.dkr.ecr.us-east-1.amazonaws.com/asg
+        image: 372200442863.dkr.ecr.us-east-1.amazonaws.com/asgbuggy
         imagePullPolicy: Always
         ports:
         - containerPort: 8080
